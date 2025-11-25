@@ -139,6 +139,7 @@ history = model.fit(train_generator,
 loss, acc = model.evaluate(val_generator, verbose=1)#start plotting here
 
 # mengambil data dari "buku harian" tadi untuk persiapan membuat grafik (visualisasi).
+# hasil data data ini akan ditampilkan per epoch (putaran belajar)
 
 # Nilai ketepatan saat latihan
 acc = history.history['accuracy']
